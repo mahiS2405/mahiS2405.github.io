@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mahesh Sindam — Résumé</title>
+    <style>
+      :root {
+        --ink: #0e0e0e;
+        --mute: #57534e;
+        --acc: #ff4d1f;
+        --paper: #ffffff;
+        --line: #e5e2dc;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 36px 24px;
+        font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+        color: var(--ink);
+        background: #f4f2ee;
+        line-height: 1.45;
+        font-size: 13px;
+      }
+      .sheet {
+        max-width: 820px;
+        margin: 0 auto;
+        background: var(--paper);
+        padding: 40px 44px;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+      }
+      @media print {
+        body {
+          background: #fff;
+          padding: 0;
+        }
+        .sheet {
+          border: none;
+          border-radius: 0;
+          padding: 20px 26px;
+        }
+        .no-print {
+          display: none !important;
+        }
+      }
+      .top-bar {
+        display: flex;
+        justify-content: flex-end;
+        gap: 10px;
+        max-width: 820px;
+        margin: 0 auto 14px;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 8px 14px;
+        border-radius: 999px;
+        background: var(--ink);
+        color: #fff;
+        font-size: 12px;
+        font-weight: 600;
+        text-decoration: none;
+        border: none;
+        cursor: pointer;
+      }
+      .btn.secondary {
+        background: #fff;
+        color: var(--ink);
+        border: 1px solid var(--line);
+      }
+      header {
+        border-bottom: 2px solid var(--ink);
+        padding-bottom: 14px;
+        margin-bottom: 16px;
+      }
+      h1 {
+        margin: 0 0 4px;
+        font-size: 26px;
+        letter-spacing: -0.03em;
+      }
+      .role {
+        font-weight: 600;
+        color: var(--acc);
+        font-size: 13px;
+        margin-bottom: 6px;
+      }
+      .meta {
+        color: var(--mute);
+        font-size: 12px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      .meta a {
+        color: var(--ink);
+        text-decoration: none;
+        border-bottom: 1px solid var(--line);
+      }
+      h2 {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: var(--acc);
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 4px;
+        margin: 18px 0 8px;
+      }
+      .entry {
+        margin-bottom: 10px;
+      }
+      .entry-head {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        font-weight: 650;
+      }
+      .entry-sub {
+        color: var(--mute);
+        font-size: 12px;
+        margin-bottom: 4px;
+      }
+      ul {
+        margin: 4px 0 0 18px;
+        padding: 0;
+      }
+      li {
+        margin-bottom: 3px;
+      }
+      .skills-grid {
+        display: grid;
+        grid-template-columns: 170px 1fr;
+        gap: 5px 14px;
+      }
+      .skill-label {
+        font-weight: 650;
+      }
+      .proj-title {
+        font-weight: 650;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="top-bar no-print">
+      <a class="btn secondary" href="/Mahesh_Sindam_Resume.docx" download>Download .DOCX</a>
+      <button class="btn" onclick="window.print()">Print / Save PDF</button>
+    </div>
+    <main class="sheet">
+      <header>
+        <h1>MAHESH SINDAM</h1>
+        <div class="role">Embedded Software Engineer &nbsp;|&nbsp; Solapur, Maharashtra</div>
+        <div class="meta">
+          <span>maheshsindam24@gmail.com</span>
+          <span>+91 9420721183</span>
+          <a href="https://www.linkedin.com/in/maheshsindam24/" target="_blank" rel="noreferrer">linkedin.com/in/maheshsindam24</a>
+          <a href="https://github.com/mahiS2405" target="_blank" rel="noreferrer">github.com/mahiS2405</a>
+        </div>
+      </header>
+
+      <section>
+        <h2>Career Objective</h2>
+        <p style="margin:0">
+          Fresh B.Tech graduate in Electronics and Telecommunication Engineering, currently training in Advanced Embedded Systems at Emertxe Information Technologies, Bengaluru. Hands-on with Embedded C, C++, Linux system programming, data structures, STM32, and microcontroller-based IoT projects on ESP32, Arduino, and Raspberry Pi. Built a Linux shell, a hash-table search engine, a wearable GPS and SMS safety band, and an EV dashboard with ADAS warning system. Seeking an Embedded Software Engineer role to contribute to embedded and automotive software development.
+        </p>
+      </section>
+
+      <section>
+        <h2>Work Experience &amp; Internship</h2>
+        <div class="entry">
+          <div class="entry-head">
+            <span>Embedded Systems Intern — Emertxe Information Technologies</span>
+            <span>July 2026</span>
+          </div>
+          <ul>
+            <li>Completed the Embedded Systems Internship with the capstone project: EV ADAS System (Real-Time Electric Vehicle Control Unit &amp; Ultrasonic ADAS Warning System) on STM32F103C8T6 (ARM Cortex-M3) using STM32CubeIDE/HAL, PICSimLab, 3× HC-SR04 ultrasonic sensors, UART CLI shell, and a live Python Matplotlib instrument cluster.</li>
+          </ul>
+        </div>
+        <div class="entry">
+          <div class="entry-head">
+            <span>Trainee — Advanced Embedded Systems Course, Emertxe Information Technologies, Bengaluru</span>
+            <span>April 2026 – Present</span>
+          </div>
+          <ul>
+            <li>Government of India certified program aligned with Skill India / NSDC under Electronics Sector Skill Council of India (ESSCI) – Embedded Software Engineer (QP ELE/Q1501).</li>
+            <li>Training in Embedded C, C++, Data Structures &amp; Algorithms (DSA), Linux System Programming, microcontrollers, and Qt with hands-on, project-based learning.</li>
+            <li>Built Linux and data-structure projects in C: Minishell, Inverted Search, Arbitrary Precision Calculator, MP3 Tag Reader, Image Steganography, and Address Book.</li>
+          </ul>
+        </div>
+        <div class="entry">
+          <div class="entry-head">
+            <span>Workshop on Industrial Robotics and Automation — PMS Robotics</span>
+            <span>April 2024</span>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-label">Programming Languages</div>
+          <div>Embedded C, C, C++, Python, Shell Scripting, HTML, CSS, JavaScript</div>
+          <div class="skill-label">Linux &amp; System Programming</div>
+          <div>System Calls (fork, execve, waitpid, dup2), Process Management, IPC (Pipes), Signal Handling (SIGINT, SIGQUIT), File I/O, Dynamic Memory Allocation</div>
+          <div class="skill-label">Embedded &amp; Hardware</div>
+          <div>STM32F103C8T6 (ARM Cortex-M3), ESP32, Arduino UNO, Raspberry Pi, UART/USART, Motors &amp; Drivers, PCB Prototyping</div>
+          <div class="skill-label">Data Structures</div>
+          <div>Single &amp; Doubly Linked Lists, Hash Tables, Pointers, Function Pointers, Bitwise Operations, String Manipulation</div>
+          <div class="skill-label">Tools &amp; Platforms</div>
+          <div>STM32CubeIDE, PICSimLab, VS Code, MPLAB IDE, Proteus, Arduino IDE, PySide6 (Qt 6), Tkinter, Supabase, Netlify, Twilio API</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Selected Projects</h2>
+        <div class="entry">
+          <div class="proj-title">EV ADAS System — Real-Time Electric Vehicle Control Unit &amp; Ultrasonic ADAS (STM32F103C8T6)</div>
+          <div>100 Hz EV powertrain loop, 10 Hz 3× HC-SR04 ADAS safety engine (FCW, TTC, BSD, Parking Assist), 5-state Vehicle FSM, UART CLI shell, and 10 fps Python Matplotlib dashboard.</div>
+        </div>
+        <div class="entry">
+          <div class="proj-title">MiniShell — POSIX Command Interpreter in C (github.com/mahiS2405/minishell)</div>
+          <div>Multi-stage pipelines (dup2), 152 external commands, job control (jobs/fg/bg), custom PS1 prompt, and signal handling (SIGINT, SIGTSTP, SIGCHLD).</div>
+        </div>
+        <div class="entry">
+          <div class="proj-title">CRC Explainer — Python / PySide6 Bit-Trace &amp; Packet Verification (github.com/mahiS2405/crc-explainer)</div>
+          <div>Interactive CRC-8/16/32 shift-register visualizer with QPainter bit rows and single-bit corruption testing.</div>
+        </div>
+        <div class="entry">
+          <div class="proj-title">Inverted Search, APC, MP3 Tag Reader/Editor, LSB Steganography &amp; Address Book (C11)</div>
+          <div>27-bucket hash index, doubly-linked arbitrary arithmetic, in-place ID3v2.3 binary editing, 24-bit BMP LSB steganography, and CSV persistence — all tested via GitHub Actions CI.</div>
+        </div>
+        <div class="entry">
+          <div class="proj-title">SOS Band (ESP32 + GPS + Twilio), Automatic Ingredient Dispenser (Raspberry Pi + PCB), ME Store Manager (Supabase + Netlify)</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <div class="entry">
+          <div class="entry-head"><span>B.Tech in Electronics and Telecommunication Engineering — N. K. Orchid College (DBATU)</span><span>2023 – 2026</span></div>
+          <div class="entry-sub">64% (CGPA 6.6)</div>
+        </div>
+        <div class="entry">
+          <div class="entry-head"><span>Diploma in Computer Technology — S. E. S. Polytechnic (MSBTE)</span><span>2020 – 2023</span></div>
+          <div class="entry-sub">82.20%</div>
+        </div>
+        <div class="entry">
+          <div class="entry-head"><span>Secondary School Certificate (Class X) — Kuchan High School (SSC)</span><span>2020</span></div>
+          <div class="entry-sub">78.40%</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Certifications &amp; Achievements</h2>
+        <ul>
+          <li><strong>Internship on Embedded Systems</strong> — Emertxe Information Technologies (July 2026).</li>
+          <li><strong>Introduction to Internet of Things</strong> — NPTEL, IIT Kharagpur (Nov 2024): 81%, Elite + Silver Certificate.</li>
+          <li><strong>Recognition Award — Tackling the Toughest Questions</strong> — Emertxe (2026).</li>
+          <li><strong>MSBTE State-Level Technical Project Competition</strong> — Sanjay Ghodawat Institute, Kolhapur (2023).</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>
