@@ -22,18 +22,18 @@
   --ah-ink: #1d0902;
   --ah-muted: #7d5a47;
 
-  /* Neon Hero Palette Tokens */
-  --neon-deep-purple: #390b50;
-  --neon-violet: #641078;
-  --neon-magenta: #c90078;
-  --neon-hot-pink: #f00083;
-  --neon-pink-glow: #ff36cb;
-  --neon-cyan: #00e5ff;
-  --neon-dark: #111827;
-  --neon-panel-bg: #fffafd;
-  --neon-panel-card: #f6eef9;
-  --neon-panel-card-hover: #eee0f3;
-  --neon-panel-muted: #664d72;
+  /* Vintage Plum & Terracotta Hero Palette Tokens */
+  --hero-plum-dark: #2a1828;
+  --hero-plum-mid: #341d2f;
+  --hero-plum-glow: #4a2638;
+  --hero-cream: #f4e7d2;
+  --hero-rust: #b2492d;
+  --hero-rust-dark: #943921;
+  --hero-ink: #241721;
+  --hero-panel-bg: #faf4e8;
+  --hero-panel-card: #f3eadc;
+  --hero-panel-card-hover: #ebe0ce;
+  --hero-panel-muted: #7b5d57;
 
   --f: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   --fm: "Spline Sans Mono", ui-monospace, SFMono-Regular, monospace;
@@ -553,7 +553,7 @@ button:focus-visible,
 }
 
 /* ===========================
-   HERO SECTION (.ahw / .ah-hero) — Neon Gradient + Monumental Portrait
+   HERO SECTION (.ahw / .ah-hero) — Vintage Plum, Halftone & Terracotta Print Theme
    =========================== */
 .ahw {
   padding: var(--ah-gap);
@@ -564,39 +564,18 @@ button:focus-visible,
   position: relative;
   border-radius: 22px;
   background:
-    radial-gradient(52% 62% at 88% 12%, rgba(240, 0, 131, 0.92) 0%, rgba(240, 0, 131, 0) 68%),
-    radial-gradient(58% 68% at 14% 10%, rgba(201, 0, 120, 0.95) 0%, rgba(201, 0, 120, 0) 70%),
-    radial-gradient(64% 64% at 18% 92%, rgba(57, 11, 80, 0.98) 0%, rgba(57, 11, 80, 0) 72%),
     radial-gradient(
-      46% 52% at 54% 52%,
-      rgba(0, 229, 255, 0.24) 0%,
-      rgba(100, 16, 120, 0.36) 50%,
-      rgba(57, 11, 80, 0) 80%
-    ),
-    linear-gradient(
-      135deg,
-      var(--neon-magenta) 0%,
-      var(--neon-hot-pink) 36%,
-      var(--neon-violet) 72%,
-      var(--neon-deep-purple) 100%
+      58% 66% at 56% 36%,
+      var(--hero-plum-glow) 0%,
+      var(--hero-plum-mid) 48%,
+      var(--hero-plum-dark) 100%
     );
-  background-size: 112% 112%;
-  animation: neonGradientDrift 18s ease-in-out infinite alternate;
   padding: var(--ah-gap);
   display: grid;
   grid-template-columns: 1fr clamp(330px, 26vw, 440px);
   gap: var(--ah-gap);
   min-height: min(92vh, 860px);
   overflow: hidden;
-}
-
-@keyframes neonGradientDrift {
-  0% {
-    background-position: 0% 0%;
-  }
-  100% {
-    background-position: 100% 100%;
-  }
 }
 
 @media (max-width: 960px) {
@@ -626,9 +605,9 @@ button:focus-visible,
   height: 30%;
   background: linear-gradient(
     to top,
-    rgba(57, 11, 80, 0.82) 0%,
-    rgba(57, 11, 80, 0.28) 55%,
-    rgba(57, 11, 80, 0) 100%
+    rgba(34, 18, 32, 0.84) 0%,
+    rgba(34, 18, 32, 0.28) 55%,
+    rgba(34, 18, 32, 0) 100%
   );
   pointer-events: none;
   z-index: 3;
@@ -642,49 +621,46 @@ button:focus-visible,
     height: 38%;
     background: linear-gradient(
       to top,
-      rgba(57, 11, 80, 0.92) 0%,
-      rgba(57, 11, 80, 0.4) 58%,
-      rgba(57, 11, 80, 0) 100%
+      rgba(34, 18, 32, 0.92) 0%,
+      rgba(34, 18, 32, 0.42) 58%,
+      rgba(34, 18, 32, 0) 100%
     );
   }
 }
 
 .ah-stagebox a:focus-visible,
 .ah-stagebox button:focus-visible {
-  outline: 2px solid var(--neon-cyan);
+  outline: 2px solid var(--hero-cream);
   outline-offset: 3px;
 }
 
+/* Halftone Risograph Dot Texture + Subtle Warm Print Glow */
 .ah-glow {
   position: absolute;
-  inset: -12%;
-  background:
+  inset: 0;
+  background-image:
+    radial-gradient(rgba(236, 219, 193, 0.18) 1.25px, transparent 1.35px),
     radial-gradient(
-      38% 42% at 44% 52%,
-      rgba(0, 229, 255, 0.34) 0%,
-      rgba(0, 229, 255, 0.08) 52%,
-      rgba(0, 229, 255, 0) 78%
-    ),
-    radial-gradient(
-      40% 44% at 64% 46%,
-      rgba(255, 54, 203, 0.34) 0%,
-      rgba(240, 0, 131, 0.1) 52%,
-      rgba(240, 0, 131, 0) 78%
+      52% 56% at 62% 42%,
+      rgba(178, 73, 45, 0.2) 0%,
+      rgba(74, 38, 56, 0.14) 55%,
+      rgba(42, 24, 40, 0) 85%
     );
+  background-size: 7px 7px, 100% 100%;
+  -webkit-mask-image: radial-gradient(
+    ellipse 88% 88% at 72% 30%,
+    rgba(0, 0, 0, 0.95) 0%,
+    rgba(0, 0, 0, 0.45) 55%,
+    rgba(0, 0, 0, 0.16) 100%
+  );
+  mask-image: radial-gradient(
+    ellipse 88% 88% at 72% 30%,
+    rgba(0, 0, 0, 0.95) 0%,
+    rgba(0, 0, 0, 0.45) 55%,
+    rgba(0, 0, 0, 0.16) 100%
+  );
   pointer-events: none;
   z-index: 0;
-  animation: ahBreathe 10s ease-in-out infinite alternate;
-}
-
-@keyframes ahBreathe {
-  0% {
-    transform: scale(0.96) translate3d(-10px, 6px, 0);
-    opacity: 0.78;
-  }
-  100% {
-    transform: scale(1.06) translate3d(10px, -10px, 0);
-    opacity: 1;
-  }
 }
 
 .ah-topbar {
@@ -701,7 +677,7 @@ button:focus-visible,
   align-items: center;
   gap: 10px;
   text-decoration: none;
-  color: var(--white);
+  color: var(--hero-cream);
   font-weight: 650;
   font-size: 16px;
   letter-spacing: -0.02em;
@@ -713,10 +689,8 @@ button:focus-visible,
   border-radius: 999px;
   object-fit: cover;
   object-position: 50% 20%;
-  border: 2px solid var(--neon-cyan);
-  box-shadow:
-    0 0 12px rgba(0, 229, 255, 0.55),
-    0 0 18px rgba(255, 54, 203, 0.55);
+  border: 2px solid #d4896a;
+  box-shadow: 0 4px 14px rgba(18, 8, 14, 0.45);
 }
 
 .ah-menu-mobile {
@@ -724,12 +698,12 @@ button:focus-visible,
   width: 42px;
   height: 42px;
   border-radius: 999px;
-  background: var(--neon-panel-bg);
-  color: var(--neon-dark);
+  background: var(--hero-panel-bg);
+  color: var(--hero-ink);
   border: 0;
   cursor: pointer;
   place-items: center;
-  box-shadow: 0 6px 20px rgba(57, 11, 80, 0.35);
+  box-shadow: 0 6px 20px rgba(20, 8, 16, 0.35);
 }
 
 @media (max-width: 960px) {
@@ -753,11 +727,10 @@ button:focus-visible,
   line-height: 0.86;
   letter-spacing: -0.015em;
   text-transform: uppercase;
-  color: var(--white);
+  color: var(--hero-cream);
   text-shadow:
-    -5px 0 24px rgba(0, 229, 255, 0.4),
-    5px 0 28px rgba(255, 54, 203, 0.44),
-    0 0 14px rgba(255, 255, 255, 0.18);
+    4px 5px 0 var(--hero-rust),
+    7px 10px 22px rgba(20, 8, 16, 0.55);
 }
 
 @media (max-width: 1200px) {
@@ -818,10 +791,7 @@ button:focus-visible,
   object-fit: contain;
   object-position: bottom center;
   transform-origin: 50% 100%;
-  filter:
-    drop-shadow(-7px -2px 11px rgba(0, 229, 255, 0.78))
-    drop-shadow(7px -2px 13px rgba(255, 54, 203, 0.8))
-    drop-shadow(0 -6px 32px rgba(0, 229, 255, 0.34));
+  filter: drop-shadow(0 18px 34px rgba(18, 8, 14, 0.58));
 }
 
 @media (max-width: 960px) {
@@ -845,17 +815,17 @@ button:focus-visible,
   font-size: 11px;
   font-weight: 500;
   letter-spacing: 0.08em;
-  color: var(--white);
+  color: var(--hero-cream);
   text-transform: uppercase;
   margin-bottom: 14px;
-  text-shadow: 0 2px 14px rgba(17, 24, 39, 0.6);
+  text-shadow: 0 2px 12px rgba(18, 8, 14, 0.55);
 }
 
 .ah-role-line::before {
   content: "";
   width: 18px;
   height: 1.5px;
-  background: linear-gradient(90deg, var(--neon-cyan), var(--neon-pink-glow));
+  background: rgba(244, 231, 210, 0.72);
 }
 
 .ah-ctas {
@@ -871,17 +841,15 @@ button:focus-visible,
   gap: 12px;
   padding: 6px 6px 6px 20px;
   border-radius: 999px;
-  background: var(--neon-cyan);
-  color: var(--neon-dark);
+  background: var(--hero-cream);
+  color: var(--hero-plum-dark);
   font-size: 14.5px;
   font-weight: 640;
   text-decoration: none;
   border: 0;
   cursor: pointer;
   white-space: nowrap;
-  box-shadow:
-    0 0 24px rgba(0, 229, 255, 0.52),
-    0 10px 28px rgba(17, 24, 39, 0.36);
+  box-shadow: 0 10px 28px rgba(18, 8, 14, 0.36);
   transition:
     transform 0.28s cubic-bezier(0.16, 1, 0.3, 1),
     box-shadow 0.28s ease,
@@ -890,32 +858,29 @@ button:focus-visible,
 
 .ah-cta:hover {
   transform: translateY(-2px);
-  background: #33ebff;
-  box-shadow:
-    0 0 34px rgba(0, 229, 255, 0.78),
-    0 14px 32px rgba(17, 24, 39, 0.42);
+  background: #fff8ed;
+  box-shadow: 0 14px 32px rgba(18, 8, 14, 0.45);
 }
 
 .ah-cta-ic {
   width: 34px;
   height: 34px;
   border-radius: 999px;
-  background: var(--neon-hot-pink);
-  color: var(--white);
+  background: var(--hero-rust);
+  color: var(--hero-cream);
   display: grid;
   place-items: center;
-  box-shadow: 0 0 12px rgba(240, 0, 131, 0.55);
 }
 
 .ah-ghost-link {
   position: relative;
-  color: var(--white);
+  color: var(--hero-cream);
   font-size: 14.5px;
   font-weight: 560;
   text-decoration: none;
   padding-bottom: 4px;
-  text-shadow: 0 2px 12px rgba(17, 24, 39, 0.55);
-  transition: text-shadow 0.25s ease, color 0.25s ease;
+  text-shadow: 0 2px 10px rgba(18, 8, 14, 0.5);
+  transition: color 0.25s ease;
 }
 
 .ah-ghost-link::after {
@@ -925,41 +890,38 @@ button:focus-visible,
   right: 0;
   bottom: 0;
   height: 1.5px;
-  background: linear-gradient(90deg, var(--neon-cyan), var(--neon-pink-glow));
-  transition: box-shadow 0.25s ease, transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+  background: rgba(244, 231, 210, 0.65);
+  transition: background-color 0.25s ease, transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
   transform-origin: left center;
 }
 
 .ah-ghost-link:hover {
-  color: var(--white);
-  text-shadow:
-    0 0 14px rgba(0, 229, 255, 0.75),
-    0 0 22px rgba(255, 54, 203, 0.55);
+  color: #ffffff;
 }
 
 .ah-ghost-link:hover::after {
-  box-shadow: 0 0 10px rgba(0, 229, 255, 0.7);
+  background: var(--hero-rust);
   transform: scaleX(0.75);
 }
 
-/* Right-docked clean off-white card with subtle magenta/violet accents */
+/* Right-docked vintage cream card */
 .ah-panel {
   position: relative;
   z-index: 4;
-  background: var(--neon-panel-bg);
-  color: var(--neon-dark);
+  background: var(--hero-panel-bg);
+  color: var(--hero-ink);
   border-radius: 16px;
   padding: clamp(22px, 2.1vw, 30px);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   gap: 24px;
-  box-shadow: 0 20px 48px rgba(57, 11, 80, 0.22);
+  box-shadow: 0 20px 46px rgba(18, 8, 14, 0.3);
 }
 
 .ah-panel a:focus-visible,
 .ah-panel button:focus-visible {
-  outline: 2px solid var(--neon-magenta);
+  outline: 2px solid var(--hero-rust);
   outline-offset: 3px;
 }
 
@@ -986,23 +948,23 @@ button:focus-visible,
   font-size: 13px;
   font-weight: 540;
   text-decoration: none;
-  color: var(--neon-dark);
+  color: var(--hero-ink);
   padding: 7px 10px;
   border-radius: 999px;
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 .ah-pnav-links a:hover {
-  background: var(--neon-panel-card);
-  color: var(--neon-magenta);
+  background: var(--hero-panel-card);
+  color: var(--hero-rust);
 }
 
 .ah-burger {
   width: 40px;
   height: 40px;
   border-radius: 999px;
-  background: var(--neon-panel-card);
-  color: var(--neon-dark);
+  background: var(--hero-panel-card);
+  color: var(--hero-ink);
   border: 0;
   cursor: pointer;
   display: grid;
@@ -1012,8 +974,8 @@ button:focus-visible,
 }
 
 .ah-burger:hover {
-  background: var(--neon-panel-card-hover);
-  color: var(--neon-magenta);
+  background: var(--hero-panel-card-hover);
+  color: var(--hero-rust);
 }
 
 .ah-intro {
@@ -1023,12 +985,12 @@ button:focus-visible,
   line-height: 1.12;
   letter-spacing: -0.036em;
   margin: 0;
-  color: var(--neon-dark);
+  color: var(--hero-ink);
 }
 
 .ah-intro em {
   font-style: normal;
-  color: var(--neon-magenta);
+  color: var(--hero-rust);
 }
 
 .ah-traits {
@@ -1047,14 +1009,14 @@ button:focus-visible,
   font-size: 10.5px;
   font-weight: 500;
   letter-spacing: 0.06em;
-  color: var(--neon-panel-muted);
+  color: var(--hero-panel-muted);
 }
 
 .ah-traits li::before {
   content: "";
   width: 12px;
   height: 1.5px;
-  background: var(--neon-magenta);
+  background: var(--hero-rust);
   flex-shrink: 0;
 }
 
@@ -1064,7 +1026,7 @@ button:focus-visible,
   font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--neon-magenta);
+  color: var(--hero-rust);
   margin-bottom: 10px;
 }
 
@@ -1075,16 +1037,16 @@ button:focus-visible,
   gap: 12px;
   padding: 15px 16px;
   border-radius: 12px;
-  background: var(--neon-panel-card);
+  background: var(--hero-panel-card);
   text-decoration: none;
-  color: var(--neon-dark);
-  border: 1px solid rgba(100, 16, 120, 0.09);
+  color: var(--hero-ink);
+  border: 1px solid rgba(42, 24, 40, 0.1);
   transition: background-color 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
 }
 
 .ah-cv-card:hover {
-  background: var(--neon-panel-card-hover);
-  border-color: rgba(201, 0, 120, 0.25);
+  background: var(--hero-panel-card-hover);
+  border-color: rgba(178, 73, 45, 0.3);
   transform: translateY(-1px);
 }
 
@@ -1095,10 +1057,10 @@ button:focus-visible,
   justify-content: space-between;
   gap: 8px 12px;
   padding-top: 14px;
-  border-top: 1px solid rgba(100, 16, 120, 0.14);
+  border-top: 1px solid rgba(42, 24, 40, 0.12);
   font-family: var(--fm);
   font-size: 10.5px;
-  color: var(--neon-panel-muted);
+  color: var(--hero-panel-muted);
 }
 
 .ah-panel-foot button {

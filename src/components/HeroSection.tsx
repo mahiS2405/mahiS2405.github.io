@@ -257,11 +257,11 @@ export function HeroSection({ onNavigateSection, onOpenArchive }: HeroSectionPro
                   <div className="font-semibold text-[15px] tracking-tight">
                     {PROFILE.fullName}
                   </div>
-                  <div className="text-xs text-[#664d72] mt-0.5">
+                  <div className="text-xs text-[#7b5d57] mt-0.5">
                     B.Tech ENTC · Emertxe Certified · {PROJECTS.length} Projects
                   </div>
                 </div>
-                <span className="w-9 h-9 rounded-full bg-[#111827] grid place-items-center text-[#f00083] shrink-0">
+                <span className="w-9 h-9 rounded-full bg-[#2a1828] grid place-items-center text-[#f4e7d2] shrink-0">
                   <ArrowTrack />
                 </span>
               </a>
@@ -272,7 +272,7 @@ export function HeroSection({ onNavigateSection, onOpenArchive }: HeroSectionPro
               <button
                 type="button"
                 onClick={onOpenArchive}
-                className="bg-transparent border-0 p-0 font-inherit text-[10.5px] uppercase tracking-[0.06em] text-[#c90078] cursor-pointer underline underline-offset-2"
+                className="bg-transparent border-0 p-0 font-inherit text-[10.5px] uppercase tracking-[0.06em] text-[#943921] cursor-pointer underline underline-offset-2"
               >
                 All {PROJECTS.length} Projects →
               </button>
