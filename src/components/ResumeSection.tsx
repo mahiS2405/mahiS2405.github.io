@@ -9,10 +9,10 @@ import { Reveal } from './Reveal';
 
 export function ResumeSection() {
   return (
-    <section id="resume" className="cv wrap" aria-label="Résumé and credentials">
+    <section id="resume" className="cv wrap" aria-label="Resume and credentials">
       <Reveal>
         <div className="sec-head">
-          <h2 className="h2">My résumé</h2>
+          <h2 className="h2">My resume</h2>
           <div className="sec-sub">
             <p>Experience, education, certifications, and core embedded &amp; systems tools.</p>
           </div>

@@ -123,7 +123,7 @@ export function Header({
                 handleLink('resume');
               }}
             >
-              Résumé
+              Resume
             </a>
             <a
               href="#contact"
@@ -253,7 +253,7 @@ export function Header({
 
             <li className="mnav-item">
               <button type="button" className="mnav-link" onClick={() => handleLink('resume')}>
-                <span>Résumé</span>
+                <span>Resume</span>
               </button>
             </li>
 

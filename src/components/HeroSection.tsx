@@ -173,7 +173,7 @@ export function HeroSection({ onNavigateSection, onOpenArchive }: HeroSectionPro
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.04, ease: [0.16, 1, 0.3, 1] }}
           className="ah-panel"
-          aria-label="Introduction and quick résumé"
+          aria-label="Introduction and quick resume"
         >
           <div className="ah-pnav">
             <nav className="ah-pnav-links" aria-label="Hero panel links">
@@ -244,7 +244,7 @@ export function HeroSection({ onNavigateSection, onOpenArchive }: HeroSectionPro
 
           <div className="space-y-4">
             <div>
-              <div className="ah-label">Résumé</div>
+              <div className="ah-label">Resume</div>
               <a
                 href="#resume"
                 onClick={(e) => {

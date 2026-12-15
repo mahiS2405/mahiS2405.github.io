@@ -256,7 +256,7 @@ export function ClosingAndFooter({
                   <span className="text-[#ff4d1f]">silicon and screen.</span>
                 </h2>
                 <p className="mt-5 text-white/75 text-base max-w-[48ch] leading-relaxed m-0">
-                  Explore my repositories, download my résumé, or reach out directly by email, phone, or LinkedIn.
+                  Explore my repositories, download my resume, or reach out directly by email, phone, or LinkedIn.
                 </p>
               </div>
 
@@ -397,7 +397,7 @@ export function ClosingAndFooter({
                     }}
                     className="no-underline hover:text-[#ff4d1f]"
                   >
-                    Résumé
+                    Resume
                   </a>
                 </li>
               </ul>
@@ -450,7 +450,7 @@ export function ClosingAndFooter({
                     rel="noreferrer noopener"
                     className="no-underline hover:text-[#ff4d1f]"
                   >
-                    Printable Résumé
+                    Printable Resume
                   </a>
                 </li>
               </ul>

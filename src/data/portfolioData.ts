@@ -807,8 +807,8 @@ export const FAQS: FaqItem[] = [
       'B.Tech in Electronics & Telecommunication Engineering (DBATU, 2023–2026), Diploma in Computer Technology (MSBTE, 82.20%), Emertxe Advanced Embedded Systems (ESSCI QP ELE/Q1501), and NPTEL IoT Elite + Silver (81%).',
   },
   {
-    question: 'Where can I view or download the résumé?',
+    question: 'Where can I view or download the resume?',
     answer:
-      'Use the Résumé section on this page to download the .docx résumé or open the printable browser view, or reach out directly at maheshsindam24@gmail.com.',
+      'Use the Resume section on this page to download the .docx resume or open the printable browser view, or reach out directly at maheshsindam24@gmail.com.',
   },
 ];
