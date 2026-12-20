@@ -344,13 +344,18 @@ export function ClosingAndFooter({
               <div className="mono text-xs text-white/50 mb-3">Site</div>
               <ul className="list-none m-0 p-0 space-y-2 text-sm font-medium">
                 <li>
-                  <button
-                    type="button"
-                    onClick={onOpenArchive}
-                    className="bg-transparent border-0 p-0 text-white hover:text-[#ff4d1f] cursor-pointer"
+                  <a
+                    href="/works/"
+                    onClick={(e) => {
+                      if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                        e.preventDefault();
+                        onOpenArchive();
+                      }
+                    }}
+                    className="text-white hover:text-[#ff4d1f] no-underline"
                   >
                     All Projects
-                  </button>
+                  </a>
                 </li>
                 <li>
                   <a
@@ -408,13 +413,18 @@ export function ClosingAndFooter({
               <ul className="list-none m-0 p-0 space-y-2 text-sm font-medium">
                 {FEATURED_PROJECTS.slice(0, 5).map((p) => (
                   <li key={p.id}>
-                    <button
-                      type="button"
-                      onClick={() => onOpenProject(p.id)}
-                      className="bg-transparent border-0 p-0 text-white hover:text-[#ff4d1f] cursor-pointer text-left"
+                    <a
+                      href={`/work/${p.id}/`}
+                      onClick={(e) => {
+                        if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                          e.preventDefault();
+                          onOpenProject(p.id);
+                        }
+                      }}
+                      className="text-white hover:text-[#ff4d1f] no-underline block text-left"
                     >
                       {p.title}
-                    </button>
+                    </a>
                   </li>
                 ))}
               </ul>

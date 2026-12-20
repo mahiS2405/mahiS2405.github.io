@@ -1,5 +1,5 @@
 import { PROFILE } from '../data/portfolioData';
-import aboutPhoto from '../assets/mahesh-photo.jpg';
+import aboutPhoto from '../assets/mahesh-photo.webp';
 import { Reveal } from './Reveal';
 
 export function AboutSection() {
@@ -8,7 +8,14 @@ export function AboutSection() {
       <Reveal>
         <div className="me-grid">
           <div className="me-photo-wrap">
-            <img src={aboutPhoto} alt="Mahesh Sindam studio portrait" loading="lazy" />
+            <img
+              src={aboutPhoto}
+              alt="Mahesh Sindam portrait — Embedded Systems and Software Engineer"
+              width={800}
+              height={800}
+              loading="lazy"
+              decoding="async"
+            />
           </div>
 
           <div>

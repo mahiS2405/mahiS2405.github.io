@@ -1,8 +1,8 @@
 import { useEffect, useRef } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
 import { PROFILE, PROJECTS } from '../data/portfolioData';
-import heroCutout from '../assets/mahesh-hero-cutout.png';
-import avatarPhoto from '../assets/mahesh-photo.jpg';
+import heroCutout from '../assets/mahesh-hero-cutout.webp';
+import avatarPhoto from '../assets/mahesh-photo.webp';
 import { ArrowTrack } from './ArrowButton';
 
 interface HeroSectionProps {
@@ -90,7 +90,14 @@ export function HeroSection({ onNavigateSection, onOpenArchive }: HeroSectionPro
               }}
               className="ah-avatar-pill"
             >
-              <img src={avatarPhoto} alt={PROFILE.fullName} className="ah-avatar-img" />
+              <img
+                src={avatarPhoto}
+                alt={`${PROFILE.fullName} — Embedded Systems Engineer`}
+                width={800}
+                height={800}
+                decoding="async"
+                className="ah-avatar-img"
+              />
               <span>{PROFILE.fullName}</span>
             </a>
 
@@ -128,7 +135,11 @@ export function HeroSection({ onNavigateSection, onOpenArchive }: HeroSectionPro
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.95, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
               src={heroCutout}
-              alt="Editorial portrait illustration of Mahesh Sindam"
+              alt="Portrait illustration of Mahesh Sindam, Embedded Systems and Software Engineer"
+              width={857}
+              height={709}
+              fetchPriority="high"
+              decoding="sync"
               className="ah-portrait-img"
             />
           </div>
@@ -269,13 +280,18 @@ export function HeroSection({ onNavigateSection, onOpenArchive }: HeroSectionPro
 
             <div className="ah-panel-foot">
               <span>{PROFILE.location.toUpperCase()}</span>
-              <button
-                type="button"
-                onClick={onOpenArchive}
-                className="bg-transparent border-0 p-0 font-inherit text-[10.5px] uppercase tracking-[0.06em] text-[#943921] cursor-pointer underline underline-offset-2"
+              <a
+                href="/works/"
+                onClick={(e) => {
+                  if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                    e.preventDefault();
+                    onOpenArchive();
+                  }
+                }}
+                className="font-inherit text-[10.5px] uppercase tracking-[0.06em] text-[#943921] underline underline-offset-2"
               >
                 All {PROJECTS.length} Projects →
-              </button>
+              </a>
             </div>
           </div>
         </motion.aside>

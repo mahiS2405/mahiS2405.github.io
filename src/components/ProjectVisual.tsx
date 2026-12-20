@@ -39,12 +39,18 @@ export function ProjectVisual({ project, compact = false }: ProjectVisualProps) 
             isLightFrame ? 'border-[#0e0e0e]/12 bg-white' : 'border-white/15 bg-[#0d1117]'
           }`}
         >
-          <img
-            src={project.images[0]}
-            alt={`${project.title} real application screenshot`}
-            className="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-[1.02]"
-            loading="lazy"
-          />
+          <picture>
+            <source srcSet={project.images[0].replace(/\.png$/i, '.webp')} type="image/webp" />
+            <img
+              src={project.images[0]}
+              alt={`${project.title} screenshot — ${project.subtitle} by Mahesh Sindam`}
+              width={project.visualType === 'me-store' ? 1024 : 1400}
+              height={project.visualType === 'me-store' ? 640 : 1050}
+              className="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
         </div>
       </div>
     );

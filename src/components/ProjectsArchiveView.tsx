@@ -47,14 +47,19 @@ export function ProjectsArchiveView({ onBackHome, onSelectProject }: ProjectsArc
     >
       <div className="wrap">
         <div className="pb-8 border-b border-[#0e0e0e]/12 flex flex-wrap items-center justify-between gap-4">
-          <button
-            type="button"
-            onClick={onBackHome}
-            className="inline-flex items-center gap-2 text-sm font-medium bg-transparent border-0 p-0 cursor-pointer hover:text-[#ff4d1f]"
+          <a
+            href="/"
+            onClick={(e) => {
+              if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                e.preventDefault();
+                onBackHome();
+              }
+            }}
+            className="inline-flex items-center gap-2 text-sm font-medium hover:text-[#ff4d1f] no-underline"
           >
             <ArrowLeft size={16} />
             <span>Back to Home</span>
-          </button>
+          </a>
           <span className="mono text-[#6e6a63]">Complete Engineering Index · {PROJECTS.length} Builds</span>
         </div>
 
@@ -161,7 +166,17 @@ export function ProjectsArchiveView({ onBackHome, onSelectProject }: ProjectsArc
                   )}
                 </div>
 
-                <PillButton onClick={() => onSelectProject(project.id)} variant="dark" size="sm">
+                <PillButton
+                  href={`/work/${project.id}/`}
+                  onClick={(e) => {
+                    if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                      e.preventDefault();
+                      onSelectProject(project.id);
+                    }
+                  }}
+                  variant="dark"
+                  size="sm"
+                >
                   Case study
                 </PillButton>
               </div>

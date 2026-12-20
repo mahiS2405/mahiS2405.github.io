@@ -33,22 +33,32 @@ export function ProjectDetailView({
         {/* Top Breadcrumb Bar */}
         <div className="flex flex-wrap items-center justify-between gap-4 pb-8 border-b border-[#0e0e0e]/12">
           <div className="flex items-center gap-4">
-            <button
-              type="button"
-              onClick={onOpenArchive}
-              className="inline-flex items-center gap-2 text-sm font-medium bg-transparent border-0 p-0 cursor-pointer hover:text-[#ff4d1f] transition-colors"
+            <a
+              href="/works/"
+              onClick={(e) => {
+                if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                  e.preventDefault();
+                  onOpenArchive();
+                }
+              }}
+              className="inline-flex items-center gap-2 text-sm font-medium hover:text-[#ff4d1f] transition-colors no-underline"
             >
               <ArrowLeft size={16} />
               <span>All work ({PROJECTS.length})</span>
-            </button>
+            </a>
             <span className="text-[#0e0e0e]/25">/</span>
-            <button
-              type="button"
-              onClick={onBackHome}
-              className="text-sm text-[#6e6a63] bg-transparent border-0 p-0 cursor-pointer hover:text-[#0e0e0e]"
+            <a
+              href="/"
+              onClick={(e) => {
+                if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                  e.preventDefault();
+                  onBackHome();
+                }
+              }}
+              className="text-sm text-[#6e6a63] hover:text-[#0e0e0e] no-underline"
             >
               Home
-            </button>
+            </a>
           </div>
 
           <span className="mono text-[#6e6a63]">
@@ -109,19 +119,31 @@ export function ProjectDetailView({
               Application Screenshots ({project.images.length})
             </div>
             <div className="grid md:grid-cols-3 gap-4">
-              {project.images.map((src, idx) => (
-                <div
-                  key={src}
-                  className="rounded-2xl overflow-hidden border border-[#0e0e0e]/12 bg-white"
-                >
-                  <img
-                    src={src}
-                    alt={`${project.title} screen ${idx + 1}`}
-                    className="w-full h-auto object-cover"
-                    loading="lazy"
-                  />
-                </div>
-              ))}
+              {project.images.map((src, idx) => {
+                const isLanding = src.endsWith('/landing.png');
+                const imgW = project.visualType === 'me-store' ? 1024 : 1400;
+                const imgH =
+                  project.visualType === 'me-store' ? (isLanding ? 640 : 938) : 1050;
+                return (
+                  <div
+                    key={src}
+                    className="rounded-2xl overflow-hidden border border-[#0e0e0e]/12 bg-white"
+                  >
+                    <picture>
+                      <source srcSet={src.replace(/\.png$/i, '.webp')} type="image/webp" />
+                      <img
+                        src={src}
+                        alt={`${project.title} screenshot ${idx + 1} — ${project.subtitle}`}
+                        width={imgW}
+                        height={imgH}
+                        className="w-full h-auto object-cover"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </picture>
+                  </div>
+                );
+              })}
             </div>
           </section>
         )}
@@ -270,7 +292,16 @@ export function ProjectDetailView({
               </div>
               <div className="text-sm text-[#2a2927] mt-2">{nextProject.subtitle}</div>
             </div>
-            <PillButton onClick={() => onSelectProject(nextProject.id)} variant="dark">
+            <PillButton
+              href={`/work/${nextProject.id}/`}
+              onClick={(e) => {
+                if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                  e.preventDefault();
+                  onSelectProject(nextProject.id);
+                }
+              }}
+              variant="dark"
+            >
               Next case study
             </PillButton>
           </div>

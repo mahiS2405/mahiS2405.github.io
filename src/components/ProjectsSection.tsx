@@ -62,13 +62,18 @@ export function ProjectsSection({
             <p>
               Real-time STM32 firmware, POSIX Linux utilities, Python/Qt analyzers, and hardware-software systems from my GitHub and engineering work.
             </p>
-            <button
-              type="button"
-              onClick={onOpenArchive}
-              className="ul-link bg-transparent border-0 p-0 cursor-pointer"
+            <a
+              href="/works/"
+              onClick={(e) => {
+                if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                  e.preventDefault();
+                  onOpenArchive();
+                }
+              }}
+              className="ul-link inline-block no-underline"
             >
               All {PROJECTS.length} projects
-            </button>
+            </a>
           </div>
         </div>
       </Reveal>
@@ -145,7 +150,13 @@ export function ProjectsSection({
                       </a>
                     )}
                     <PillButton
-                      onClick={() => onOpenProject(project.id)}
+                      href={`/work/${project.id}/`}
+                      onClick={(e) => {
+                        if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                          e.preventDefault();
+                          onOpenProject(project.id);
+                        }
+                      }}
                       variant={project.theme === 'dark' ? 'light' : 'dark'}
                       size="sm"
                     >

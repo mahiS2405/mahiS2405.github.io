@@ -78,7 +78,7 @@ export function Header({
       <header className={`hd ${hideBar ? 'is-hidden' : ''}`} aria-label="Primary navigation">
         <div className="hd-in">
           <a
-            href="#/"
+            href="/"
             onClick={(e) => {
               e.preventDefault();
               handleLink();
@@ -182,18 +182,21 @@ export function Header({
         <nav className="w-full max-w-[var(--max)] mx-auto my-auto py-6" aria-label="Drawer navigation">
           <ul className="mnav-list">
             <li className="mnav-item">
-              <button
-                type="button"
-                className="mnav-link"
-                onClick={() => {
-                  setMenuOpen(false);
-                  onOpenArchive();
+              <a
+                href="/works/"
+                className="mnav-link no-underline"
+                onClick={(e) => {
+                  if (!e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+                    e.preventDefault();
+                    setMenuOpen(false);
+                    onOpenArchive();
+                  }
                 }}
               >
                 <span>
                   Projects<sup className="mnav-sup">{PROJECTS.length}</sup>
                 </span>
-              </button>
+              </a>
             </li>
 
             <li className="mnav-item">

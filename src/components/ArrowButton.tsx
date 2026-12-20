@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import type { MouseEvent, ReactNode } from 'react';
 
 export function ArrowTrack() {
   return (
@@ -16,7 +16,7 @@ export function ArrowTrack() {
 interface PillButtonProps {
   children: ReactNode;
   href?: string;
-  onClick?: () => void;
+  onClick?: (e: MouseEvent<HTMLElement>) => void;
   variant?: 'dark' | 'acc' | 'light';
   size?: 'md' | 'sm';
   external?: boolean;
